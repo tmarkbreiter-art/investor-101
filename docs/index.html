@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang='en'><head>
 <meta charset='UTF-8'>
 <meta name='viewport' content='width=device-width,initial-scale=1.0'>
-<title>INVESTOR 101 - AXIOM US - Monday, December 21 2026</title>
+<title>INVESTOR 101 - AXIOM US - Tuesday, December 22 2026</title>
 <style>
 :root{
   --page:#F7F5F0;--card:#fff;--card2:#FAFAF7;--border:#E8E3DA;--border2:#EDE9E0;
@@ -164,35 +164,165 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='tbs'><div class='tbs-l'>My Budget</div><div class='tbs-v'>$<input class='budget-input' id='budgetInput' type='number' value='500' oninput='recalcTotals()'/></div></div>
 <div class='tbs'><div class='tbs-l'>Invested</div><div class='tbs-v' id='investedVal'>$0.00</div></div>
 <div class='tbs'><div class='tbs-l'>Cash Left</div><div class='tbs-v' id='cashVal'>$500.00</div></div>
-<div class='tbs'><div class='tbs-l'>Buy Signals</div><div class='tbs-v' style='color:#059669'>1 stocks</div></div>
-<div style='font-size:11px;color:#9D9690;white-space:nowrap'>04:33 PM ET</div>
+<div class='tbs'><div class='tbs-l'>Buy Signals</div><div class='tbs-v' style='color:#059669'>3 stocks</div></div>
+<div style='font-size:11px;color:#9D9690;white-space:nowrap'>12:18 PM ET</div>
 </div></div></div>
 <div class='wrap'>
 <div class='refresh-bar'>
-<span>📡 Last updated: <strong>Monday, December 21 2026 at 04:33 PM ET</strong> — data updates automatically each day</span>
+<span>📡 Last updated: <strong>Tuesday, December 22 2026 at 12:18 PM ET</strong> — data updates automatically each day</span>
 </div>
 <div class='pulse'>
-<div class='pi'><div class='pi-l'>S&amp;P 500 (whole market)</div><div class='pi-v' style='color:#059669'>$731.48</div><div class='pi-c' style='color:#059669'>+0.6% today</div></div>
-<div class='pi'><div class='pi-l'>Nasdaq (tech stocks)</div><div class='pi-v' style='color:#059669'>$677.99</div><div class='pi-c' style='color:#059669'>+0.0% today</div></div>
-<div class='pi'><div class='pi-l'>Oil prices</div><div class='pi-v'>$137.94</div><div class='pi-c'>+1.0% today</div></div>
-<div class='pi'><div class='pi-l'>Market Fear Level</div><div class='pi-v' style='color:#059669'>$18.17</div><div class='pi-c' style='color:#059669'>GREED</div></div>
+<div class='pi'><div class='pi-l'>S&amp;P 500 (whole market)</div><div class='pi-v' style='color:#DC2626'>$725.58</div><div class='pi-c' style='color:#DC2626'>-0.8% today</div></div>
+<div class='pi'><div class='pi-l'>Nasdaq (tech stocks)</div><div class='pi-v' style='color:#DC2626'>$665.00</div><div class='pi-c' style='color:#DC2626'>-1.9% today</div></div>
+<div class='pi'><div class='pi-l'>Oil prices</div><div class='pi-v'>$142.13</div><div class='pi-c'>+3.0% today</div></div>
+<div class='pi'><div class='pi-l'>Market Fear Level</div><div class='pi-v' style='color:#059669'>$18.54</div><div class='pi-c' style='color:#059669'>GREED</div></div>
 </div>
-<div class='regime' style='background:#F0FDF4;border-color:#059669'>
+<div class='regime' style='background:#FFFBEB;border-color:#D97706'>
 <div class='regime-label'>Today's Market Conditions</div>
-<div class='regime-val' style='color:#059669'>BULL MARKET — Good conditions to invest</div>
-<div class='regime-sub'>Today's buy signals: <strong>AMZN</strong></div>
+<div class='regime-val' style='color:#D97706'>MIXED — Market is uncertain, be selective</div>
+<div class='regime-sub'>Today's buy signals: <strong>COP, MSFT, AMZN</strong></div>
 </div>
 <div class='stats'>
-<div class='sb'><div class='sb-l'>Stocks to Buy Now</div><div class='sb-v' style='color:#059669'>1</div><div class='sb-s'>system-verified signals</div></div>
+<div class='sb'><div class='sb-l'>Stocks to Buy Now</div><div class='sb-v' style='color:#059669'>3</div><div class='sb-s'>system-verified signals</div></div>
 <div class='sb'><div class='sb-l'>Stocks to Watch</div><div class='sb-v' style='color:#D97706'>5</div><div class='sb-s'>not ready to buy yet</div></div>
-<div class='sb'><div class='sb-l'>You Have Invested</div><div class='sb-v' id='investedStat'>$0.00</div><div class='sb-s'>across 6 stocks</div></div>
+<div class='sb'><div class='sb-l'>You Have Invested</div><div class='sb-v' id='investedStat'>$0.00</div><div class='sb-s'>across 8 stocks</div></div>
 <div class='sb'><div class='sb-l'>Cash Remaining</div><div class='sb-v' id='cashStat'>$500.00</div><div class='sb-s'>available to deploy</div></div>
 </div>
 <div class='sec-hdr'>
 <div class='sec-t'>Today's Stock Analysis</div>
 <div class='sec-s'>Tap any card to see full details &amp; enter your investment amount</div>
 </div>
-<div class='grid'><div class='scard' id='card-AMZN' onclick='toggleCard("card-AMZN")'>
+<div class='grid'><div class='scard' id='card-COP' onclick='toggleCard("card-COP")'>
+<div class='sc-top'>
+<div class='sc-left'>
+<div class='sc-sym' style='color:#059669'>COP</div>
+<div class='sc-name'>ConocoPhillips</div>
+<div class='sc-sec'>Energy</div>
+</div>
+<div class='sc-right'>
+<div class='verdict' style='background:#F0FDF4;color:#059669;border-color:#059669'>BUY</div>
+<div style='font-size:20px;font-weight:800;margin:4px 0'>$135.71</div>
+<div class='sc-summary'>System says buy now</div>
+</div></div>
+<div class='sc-expand' id='expand-card-COP'>▼ Tap to see full analysis</div>
+<div class='sc-body' id='body-card-COP'>
+<div class='sc-price'>
+<div style='display:flex;align-items:center;gap:10px;margin-bottom:10px'>
+<div class='price-val'>$135.71</div>
+<div class='chg' style='background:#F0FDF4;color:#059669'>+2.5% today</div>
+</div>
+<div class='yr-range-label'>Where it sits in its yearly range</div>
+<div class='range-lbl'><span>Yearly Low $90.75</span><span>70.8% of the way up</span><span>Yearly High $154.28</span></div>
+<div class='range-track'><div class='range-pin' style='left:calc(70.8% - 5px)'></div></div>
+</div>
+<div class='score-section'>
+<div class='score-badge' style='background:#F0FDF4;color:#059669'>STRONG BUY CANDIDATE</div>
+<div class='score-num'>Overall Score: <strong>80.8 / 100</strong></div>
+<div class='score-bars'>
+<div class='sbar'><span class='sbar-l'>Price Momentum</span><div class='sbar-t'><div class='sbar-f' style='width:67%;background:#D97706'></div></div><span class='sbar-v'>67%</span></div>
+<div class='sbar'><span class='sbar-l'>Risk Level</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
+<div class='sbar'><span class='sbar-l'>Company Quality</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
+<div class='sbar'><span class='sbar-l'>Market Conditions</span><div class='sbar-t'><div class='sbar-f' style='width:70%;background:#D97706'></div></div><span class='sbar-v'>70%</span></div>
+<div class='sbar'><span class='sbar-l'>News & Events</span><div class='sbar-t'><div class='sbar-f' style='width:70%;background:#D97706'></div></div><span class='sbar-v'>70%</span></div>
+</div></div>
+<div class='checks'><div class='cl-t'>Safety Checks</div>
+<div class='cli'><div class='cli-q'>Is the price too high right now?</div><div class='cli-a'>✅ No — price is at a reasonable level</div></div>
+<div class='cli'><div class='cli-q'>Is the price trending upward?</div><div class='cli-a'>⚠️ Mixed — short-term up but not fully confirmed</div></div>
+<div class='cli'><div class='cli-q'>How is it doing vs. the past year?</div><div class='cli-a'>✅ Healthy — not at extreme highs or lows</div></div>
+</div>
+<div class='levels'>
+<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$135.30 – $136.12</div><div class='lbox-sub'>Best price to buy</div></div>
+<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$124.85</div><div class='lbox-sub'>Protect yourself here</div></div>
+<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$156.07</div><div class='lbox-sub'>Where it could go</div></div>
+</div>
+<div class='alloc-section' onclick='event.stopPropagation()'>
+<div class='alloc-title'>💵 How much do you want to invest?</div>
+<div class='alloc-row'>
+<input class='alloc-inp' id='alloc-inp-COP' type='number' min='0' placeholder='$0'
+  oninput='updateRR("COP",135.71,124.85,156.07)' />
+<span class='alloc-shares' id='shares-COP'></span>
+</div>
+<div class='rr-panel'>
+<div class='rr-title'>Your Risk &amp; Reward</div>
+<div class='rr-row'><span>💰 You could make (if it hits target)</span><span class='rr-gain' id='rr-gain-COP'>enter amount</span></div>
+<div class='rr-row'><span>🛑 You could lose (if it hits sell point)</span><span class='rr-loss' id='rr-loss-COP'>enter amount</span></div>
+<div class='rr-row'><span>📊 For every $1 you risk, you could make</span><span class='rr-ratio' id='rr-ratio-COP'>-</span></div>
+<div class='rr-explain' id='rr-explain-COP'></div>
+</div>
+<button class='ask-axiom-btn' onclick='askAxiomAbout("COP","BUY",80.8,135.71,124.85,156.07)'>💬 Ask AXIOM — should I put money in COP?</button>
+</div>
+<div class='sc-ai'>
+<div class='ai-badge'>🤖 AXIOM Coach says</div>
+<div class='ai-why'>This stock scored well on price momentum and company quality.</div>
+<div class='ai-watch'>⚠️ Watch for any big price drops — if it falls to the sell point, act quickly to protect yourself.</div>
+</div>
+</div></div>
+<div class='scard' id='card-MSFT' onclick='toggleCard("card-MSFT")'>
+<div class='sc-top'>
+<div class='sc-left'>
+<div class='sc-sym' style='color:#059669'>MSFT</div>
+<div class='sc-name'>Microsoft</div>
+<div class='sc-sec'>Technology</div>
+</div>
+<div class='sc-right'>
+<div class='verdict' style='background:#F0FDF4;color:#059669;border-color:#059669'>BUY</div>
+<div style='font-size:20px;font-weight:800;margin:4px 0'>$455.84</div>
+<div class='sc-summary'>System says buy now</div>
+</div></div>
+<div class='sc-expand' id='expand-card-MSFT'>▼ Tap to see full analysis</div>
+<div class='sc-body' id='body-card-MSFT'>
+<div class='sc-price'>
+<div style='display:flex;align-items:center;gap:10px;margin-bottom:10px'>
+<div class='price-val'>$455.84</div>
+<div class='chg' style='background:#FFF1F2;color:#DC2626'>-0.6% today</div>
+</div>
+<div class='yr-range-label'>Where it sits in its yearly range</div>
+<div class='range-lbl'><span>Yearly Low $349.20</span><span>50.8% of the way up</span><span>Yearly High $559.15</span></div>
+<div class='range-track'><div class='range-pin' style='left:calc(50.8% - 5px)'></div></div>
+</div>
+<div class='score-section'>
+<div class='score-badge' style='background:#F0FDF4;color:#059669'>STRONG BUY CANDIDATE</div>
+<div class='score-num'>Overall Score: <strong>80.8 / 100</strong></div>
+<div class='score-bars'>
+<div class='sbar'><span class='sbar-l'>Price Momentum</span><div class='sbar-t'><div class='sbar-f' style='width:62%;background:#D97706'></div></div><span class='sbar-v'>62%</span></div>
+<div class='sbar'><span class='sbar-l'>Risk Level</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
+<div class='sbar'><span class='sbar-l'>Company Quality</span><div class='sbar-t'><div class='sbar-f' style='width:95%;background:#059669'></div></div><span class='sbar-v'>95%</span></div>
+<div class='sbar'><span class='sbar-l'>Market Conditions</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
+<div class='sbar'><span class='sbar-l'>News & Events</span><div class='sbar-t'><div class='sbar-f' style='width:70%;background:#D97706'></div></div><span class='sbar-v'>70%</span></div>
+</div></div>
+<div class='checks'><div class='cl-t'>Safety Checks</div>
+<div class='cli'><div class='cli-q'>Is the price too high right now?</div><div class='cli-a'>✅ No — price is at a reasonable level</div></div>
+<div class='cli'><div class='cli-q'>Is the price trending upward?</div><div class='cli-a'>⚠️ Mixed — short-term up but not fully confirmed</div></div>
+<div class='cli'><div class='cli-q'>How is it doing vs. the past year?</div><div class='cli-a'>✅ Healthy — not at extreme highs or lows</div></div>
+</div>
+<div class='levels'>
+<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$454.47 – $457.21</div><div class='lbox-sub'>Best price to buy</div></div>
+<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$419.37</div><div class='lbox-sub'>Protect yourself here</div></div>
+<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$524.22</div><div class='lbox-sub'>Where it could go</div></div>
+</div>
+<div class='alloc-section' onclick='event.stopPropagation()'>
+<div class='alloc-title'>💵 How much do you want to invest?</div>
+<div class='alloc-row'>
+<input class='alloc-inp' id='alloc-inp-MSFT' type='number' min='0' placeholder='$0'
+  oninput='updateRR("MSFT",455.84,419.37,524.22)' />
+<span class='alloc-shares' id='shares-MSFT'></span>
+</div>
+<div class='rr-panel'>
+<div class='rr-title'>Your Risk &amp; Reward</div>
+<div class='rr-row'><span>💰 You could make (if it hits target)</span><span class='rr-gain' id='rr-gain-MSFT'>enter amount</span></div>
+<div class='rr-row'><span>🛑 You could lose (if it hits sell point)</span><span class='rr-loss' id='rr-loss-MSFT'>enter amount</span></div>
+<div class='rr-row'><span>📊 For every $1 you risk, you could make</span><span class='rr-ratio' id='rr-ratio-MSFT'>-</span></div>
+<div class='rr-explain' id='rr-explain-MSFT'></div>
+</div>
+<button class='ask-axiom-btn' onclick='askAxiomAbout("MSFT","BUY",80.8,455.84,419.37,524.22)'>💬 Ask AXIOM — should I put money in MSFT?</button>
+</div>
+<div class='sc-ai'>
+<div class='ai-badge'>🤖 AXIOM Coach says</div>
+<div class='ai-why'>This stock scored well on price momentum and company quality.</div>
+<div class='ai-watch'>⚠️ Watch for any big price drops — if it falls to the sell point, act quickly to protect yourself.</div>
+</div>
+</div></div>
+<div class='scard' id='card-AMZN' onclick='toggleCard("card-AMZN")'>
 <div class='sc-top'>
 <div class='sc-left'>
 <div class='sc-sym' style='color:#059669'>AMZN</div>
@@ -201,19 +331,19 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 </div>
 <div class='sc-right'>
 <div class='verdict' style='background:#F0FDF4;color:#059669;border-color:#059669'>BUY</div>
-<div style='font-size:20px;font-weight:800;margin:4px 0'>$269.62</div>
+<div style='font-size:20px;font-weight:800;margin:4px 0'>$270.75</div>
 <div class='sc-summary'>System says buy now</div>
 </div></div>
 <div class='sc-expand' id='expand-card-AMZN'>▼ Tap to see full analysis</div>
 <div class='sc-body' id='body-card-AMZN'>
 <div class='sc-price'>
 <div style='display:flex;align-items:center;gap:10px;margin-bottom:10px'>
-<div class='price-val'>$269.62</div>
-<div class='chg' style='background:#F0FDF4;color:#059669'>+2.0% today</div>
+<div class='price-val'>$270.75</div>
+<div class='chg' style='background:#F0FDF4;color:#059669'>+0.4% today</div>
 </div>
 <div class='yr-range-label'>Where it sits in its yearly range</div>
-<div class='range-lbl'><span>Yearly Low $196.00</span><span>80.7% of the way up</span><span>Yearly High $287.20</span></div>
-<div class='range-track'><div class='range-pin' style='left:calc(80.7% - 5px)'></div></div>
+<div class='range-lbl'><span>Yearly Low $196.00</span><span>82.0% of the way up</span><span>Yearly High $287.20</span></div>
+<div class='range-track'><div class='range-pin' style='left:calc(82.0% - 5px)'></div></div>
 </div>
 <div class='score-section'>
 <div class='score-badge' style='background:#F0FDF4;color:#059669'>STRONG BUY CANDIDATE</div>
@@ -231,15 +361,15 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='cli'><div class='cli-q'>How is it doing vs. the past year?</div><div class='cli-a'>✅ Healthy — not at extreme highs or lows</div></div>
 </div>
 <div class='levels'>
-<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$268.81 – $270.43</div><div class='lbox-sub'>Best price to buy</div></div>
-<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$248.05</div><div class='lbox-sub'>Protect yourself here</div></div>
-<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$310.06</div><div class='lbox-sub'>Where it could go</div></div>
+<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$269.94 – $271.56</div><div class='lbox-sub'>Best price to buy</div></div>
+<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$249.09</div><div class='lbox-sub'>Protect yourself here</div></div>
+<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$311.36</div><div class='lbox-sub'>Where it could go</div></div>
 </div>
 <div class='alloc-section' onclick='event.stopPropagation()'>
 <div class='alloc-title'>💵 How much do you want to invest?</div>
 <div class='alloc-row'>
 <input class='alloc-inp' id='alloc-inp-AMZN' type='number' min='0' placeholder='$0'
-  oninput='updateRR("AMZN",269.62,248.05,310.06)' />
+  oninput='updateRR("AMZN",270.75,249.09,311.36)' />
 <span class='alloc-shares' id='shares-AMZN'></span>
 </div>
 <div class='rr-panel'>
@@ -249,72 +379,7 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='rr-row'><span>📊 For every $1 you risk, you could make</span><span class='rr-ratio' id='rr-ratio-AMZN'>-</span></div>
 <div class='rr-explain' id='rr-explain-AMZN'></div>
 </div>
-<button class='ask-axiom-btn' onclick='askAxiomAbout("AMZN","BUY",87.6,269.62,248.05,310.06)'>💬 Ask AXIOM — should I put money in AMZN?</button>
-</div>
-<div class='sc-ai'>
-<div class='ai-badge'>🤖 AXIOM Coach says</div>
-<div class='ai-why'>This stock scored well on price momentum and company quality.</div>
-<div class='ai-watch'>⚠️ Watch for any big price drops — if it falls to the sell point, act quickly to protect yourself.</div>
-</div>
-</div></div>
-<div class='scard' id='card-GOOGL' onclick='toggleCard("card-GOOGL")'>
-<div class='sc-top'>
-<div class='sc-left'>
-<div class='sc-sym' style='color:#D97706'>GOOGL</div>
-<div class='sc-name'>Alphabet</div>
-<div class='sc-sec'>Technology</div>
-</div>
-<div class='sc-right'>
-<div class='verdict' style='background:#FFFBEB;color:#D97706;border-color:#D97706'>HOLD</div>
-<div style='font-size:20px;font-weight:800;margin:4px 0'>$290.16</div>
-<div class='sc-summary'>Watch — not buying yet</div>
-</div></div>
-<div class='sc-expand' id='expand-card-GOOGL'>▼ Tap to see full analysis</div>
-<div class='sc-body' id='body-card-GOOGL'>
-<div class='sc-price'>
-<div style='display:flex;align-items:center;gap:10px;margin-bottom:10px'>
-<div class='price-val'>$290.16</div>
-<div class='chg' style='background:#F0FDF4;color:#059669'>+2.7% today</div>
-</div>
-<div class='yr-range-label'>Where it sits in its yearly range</div>
-<div class='range-lbl'><span>Yearly Low $259.00</span><span>20.8% of the way up</span><span>Yearly High $408.61</span></div>
-<div class='range-track'><div class='range-pin' style='left:calc(20.8% - 5px)'></div></div>
-</div>
-<div class='score-section'>
-<div class='score-badge' style='background:#FFFBEB;color:#D97706'>DECENT PICK</div>
-<div class='score-num'>Overall Score: <strong>78.6 / 100</strong></div>
-<div class='score-bars'>
-<div class='sbar'><span class='sbar-l'>Price Momentum</span><div class='sbar-t'><div class='sbar-f' style='width:54%;background:#D97706'></div></div><span class='sbar-v'>54%</span></div>
-<div class='sbar'><span class='sbar-l'>Risk Level</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
-<div class='sbar'><span class='sbar-l'>Company Quality</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
-<div class='sbar'><span class='sbar-l'>Market Conditions</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
-<div class='sbar'><span class='sbar-l'>News & Events</span><div class='sbar-t'><div class='sbar-f' style='width:70%;background:#D97706'></div></div><span class='sbar-v'>70%</span></div>
-</div></div>
-<div class='checks'><div class='cl-t'>Safety Checks</div>
-<div class='cli'><div class='cli-q'>Is the price too high right now?</div><div class='cli-a'>✅ No — price is at a reasonable level</div></div>
-<div class='cli'><div class='cli-q'>Is the price trending upward?</div><div class='cli-a'>⚠️ Mixed — short-term up but not fully confirmed</div></div>
-<div class='cli'><div class='cli-q'>How is it doing vs. the past year?</div><div class='cli-a'>✅ Healthy — not at extreme highs or lows</div></div>
-</div>
-<div class='levels'>
-<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$289.29 – $291.03</div><div class='lbox-sub'>Best price to buy</div></div>
-<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$266.95</div><div class='lbox-sub'>Protect yourself here</div></div>
-<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$333.68</div><div class='lbox-sub'>Where it could go</div></div>
-</div>
-<div class='alloc-section' onclick='event.stopPropagation()'>
-<div class='alloc-title'>💵 How much do you want to invest?</div>
-<div class='alloc-row'>
-<input class='alloc-inp' id='alloc-inp-GOOGL' type='number' min='0' placeholder='$0'
-  oninput='updateRR("GOOGL",290.16,266.95,333.68)' />
-<span class='alloc-shares' id='shares-GOOGL'></span>
-</div>
-<div class='rr-panel'>
-<div class='rr-title'>Your Risk &amp; Reward</div>
-<div class='rr-row'><span>💰 You could make (if it hits target)</span><span class='rr-gain' id='rr-gain-GOOGL'>enter amount</span></div>
-<div class='rr-row'><span>🛑 You could lose (if it hits sell point)</span><span class='rr-loss' id='rr-loss-GOOGL'>enter amount</span></div>
-<div class='rr-row'><span>📊 For every $1 you risk, you could make</span><span class='rr-ratio' id='rr-ratio-GOOGL'>-</span></div>
-<div class='rr-explain' id='rr-explain-GOOGL'></div>
-</div>
-<button class='ask-axiom-btn' onclick='askAxiomAbout("GOOGL","HOLD",78.6,290.16,266.95,333.68)'>💬 Ask AXIOM — should I put money in GOOGL?</button>
+<button class='ask-axiom-btn' onclick='askAxiomAbout("AMZN","BUY",87.6,270.75,249.09,311.36)'>💬 Ask AXIOM — should I put money in AMZN?</button>
 </div>
 <div class='sc-ai'>
 <div class='ai-badge'>🤖 AXIOM Coach says</div>
@@ -331,19 +396,19 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 </div>
 <div class='sc-right'>
 <div class='verdict' style='background:#FFFBEB;color:#D97706;border-color:#D97706'>HOLD</div>
-<div style='font-size:20px;font-weight:800;margin:4px 0'>$391.54</div>
+<div style='font-size:20px;font-weight:800;margin:4px 0'>$389.03</div>
 <div class='sc-summary'>Watch — not buying yet</div>
 </div></div>
 <div class='sc-expand' id='expand-card-TSLA'>▼ Tap to see full analysis</div>
 <div class='sc-body' id='body-card-TSLA'>
 <div class='sc-price'>
 <div style='display:flex;align-items:center;gap:10px;margin-bottom:10px'>
-<div class='price-val'>$391.54</div>
-<div class='chg' style='background:#FFF1F2;color:#DC2626'>-0.5% today</div>
+<div class='price-val'>$389.03</div>
+<div class='chg' style='background:#FFF1F2;color:#DC2626'>-0.6% today</div>
 </div>
 <div class='yr-range-label'>Where it sits in its yearly range</div>
-<div class='range-lbl'><span>Yearly Low $297.38</span><span>46.7% of the way up</span><span>Yearly High $498.83</span></div>
-<div class='range-track'><div class='range-pin' style='left:calc(46.7% - 5px)'></div></div>
+<div class='range-lbl'><span>Yearly Low $297.38</span><span>47.1% of the way up</span><span>Yearly High $491.97</span></div>
+<div class='range-track'><div class='range-pin' style='left:calc(47.1% - 5px)'></div></div>
 </div>
 <div class='score-section'>
 <div class='score-badge' style='background:#FFFBEB;color:#D97706'>DECENT PICK</div>
@@ -361,15 +426,15 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='cli'><div class='cli-q'>How is it doing vs. the past year?</div><div class='cli-a'>✅ Healthy — not at extreme highs or lows</div></div>
 </div>
 <div class='levels'>
-<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$390.37 – $392.71</div><div class='lbox-sub'>Best price to buy</div></div>
-<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$360.22</div><div class='lbox-sub'>Protect yourself here</div></div>
-<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$450.27</div><div class='lbox-sub'>Where it could go</div></div>
+<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$387.86 – $390.20</div><div class='lbox-sub'>Best price to buy</div></div>
+<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$357.91</div><div class='lbox-sub'>Protect yourself here</div></div>
+<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$447.38</div><div class='lbox-sub'>Where it could go</div></div>
 </div>
 <div class='alloc-section' onclick='event.stopPropagation()'>
 <div class='alloc-title'>💵 How much do you want to invest?</div>
 <div class='alloc-row'>
 <input class='alloc-inp' id='alloc-inp-TSLA' type='number' min='0' placeholder='$0'
-  oninput='updateRR("TSLA",391.54,360.22,450.27)' />
+  oninput='updateRR("TSLA",389.03,357.91,447.38)' />
 <span class='alloc-shares' id='shares-TSLA'></span>
 </div>
 <div class='rr-panel'>
@@ -379,7 +444,7 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='rr-row'><span>📊 For every $1 you risk, you could make</span><span class='rr-ratio' id='rr-ratio-TSLA'>-</span></div>
 <div class='rr-explain' id='rr-explain-TSLA'></div>
 </div>
-<button class='ask-axiom-btn' onclick='askAxiomAbout("TSLA","HOLD",77.3,391.54,360.22,450.27)'>💬 Ask AXIOM — should I put money in TSLA?</button>
+<button class='ask-axiom-btn' onclick='askAxiomAbout("TSLA","HOLD",77.3,389.03,357.91,447.38)'>💬 Ask AXIOM — should I put money in TSLA?</button>
 </div>
 <div class='sc-ai'>
 <div class='ai-badge'>🤖 AXIOM Coach says</div>
@@ -396,19 +461,19 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 </div>
 <div class='sc-right'>
 <div class='verdict' style='background:#FFFBEB;color:#D97706;border-color:#D97706'>HOLD</div>
-<div style='font-size:20px;font-weight:800;margin:4px 0'>$141.44</div>
+<div style='font-size:20px;font-weight:800;margin:4px 0'>$134.82</div>
 <div class='sc-summary'>Watch — not buying yet</div>
 </div></div>
 <div class='sc-expand' id='expand-card-NVDA'>▼ Tap to see full analysis</div>
 <div class='sc-body' id='body-card-NVDA'>
 <div class='sc-price'>
 <div style='display:flex;align-items:center;gap:10px;margin-bottom:10px'>
-<div class='price-val'>$141.44</div>
-<div class='chg' style='background:#F0FDF4;color:#059669'>+0.2% today</div>
+<div class='price-val'>$134.82</div>
+<div class='chg' style='background:#FFF1F2;color:#DC2626'>-4.7% today</div>
 </div>
 <div class='yr-range-label'>Where it sits in its yearly range</div>
-<div class='range-lbl'><span>Yearly Low $118.25</span><span>18.5% of the way up</span><span>Yearly High $243.37</span></div>
-<div class='range-track'><div class='range-pin' style='left:calc(18.5% - 5px)'></div></div>
+<div class='range-lbl'><span>Yearly Low $118.25</span><span>13.2% of the way up</span><span>Yearly High $243.37</span></div>
+<div class='range-track'><div class='range-pin' style='left:calc(13.2% - 5px)'></div></div>
 </div>
 <div class='score-section'>
 <div class='score-badge' style='background:#FFF1F2;color:#DC2626'>WEAK — WAIT</div>
@@ -426,15 +491,15 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='cli'><div class='cli-q'>How is it doing vs. the past year?</div><div class='cli-a'>⚠️ Near its highest price in a year — elevated risk</div></div>
 </div>
 <div class='levels'>
-<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$141.02 – $141.86</div><div class='lbox-sub'>Best price to buy</div></div>
-<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$130.12</div><div class='lbox-sub'>Protect yourself here</div></div>
-<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$162.66</div><div class='lbox-sub'>Where it could go</div></div>
+<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$135.01 – $136.37</div><div class='lbox-sub'>Best price to buy</div></div>
+<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$124.03</div><div class='lbox-sub'>Protect yourself here</div></div>
+<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$155.04</div><div class='lbox-sub'>Where it could go</div></div>
 </div>
 <div class='alloc-section' onclick='event.stopPropagation()'>
 <div class='alloc-title'>💵 How much do you want to invest?</div>
 <div class='alloc-row'>
 <input class='alloc-inp' id='alloc-inp-NVDA' type='number' min='0' placeholder='$0'
-  oninput='updateRR("NVDA",141.44,130.12,162.66)' />
+  oninput='updateRR("NVDA",134.82,124.03,155.04)' />
 <span class='alloc-shares' id='shares-NVDA'></span>
 </div>
 <div class='rr-panel'>
@@ -444,7 +509,72 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='rr-row'><span>📊 For every $1 you risk, you could make</span><span class='rr-ratio' id='rr-ratio-NVDA'>-</span></div>
 <div class='rr-explain' id='rr-explain-NVDA'></div>
 </div>
-<button class='ask-axiom-btn' onclick='askAxiomAbout("NVDA","HOLD",69.8,141.44,130.12,162.66)'>💬 Ask AXIOM — should I put money in NVDA?</button>
+<button class='ask-axiom-btn' onclick='askAxiomAbout("NVDA","HOLD",69.8,134.82,124.03,155.04)'>💬 Ask AXIOM — should I put money in NVDA?</button>
+</div>
+<div class='sc-ai'>
+<div class='ai-badge'>🤖 AXIOM Coach says</div>
+<div class='ai-why'>This stock scored well on price momentum and company quality.</div>
+<div class='ai-watch'>⚠️ Watch for any big price drops — if it falls to the sell point, act quickly to protect yourself.</div>
+</div>
+</div></div>
+<div class='scard' id='card-GOOGL' onclick='toggleCard("card-GOOGL")'>
+<div class='sc-top'>
+<div class='sc-left'>
+<div class='sc-sym' style='color:#D97706'>GOOGL</div>
+<div class='sc-name'>Alphabet</div>
+<div class='sc-sec'>Technology</div>
+</div>
+<div class='sc-right'>
+<div class='verdict' style='background:#FFFBEB;color:#D97706;border-color:#D97706'>HOLD</div>
+<div style='font-size:20px;font-weight:800;margin:4px 0'>$287.24</div>
+<div class='sc-summary'>Watch — not buying yet</div>
+</div></div>
+<div class='sc-expand' id='expand-card-GOOGL'>▼ Tap to see full analysis</div>
+<div class='sc-body' id='body-card-GOOGL'>
+<div class='sc-price'>
+<div style='display:flex;align-items:center;gap:10px;margin-bottom:10px'>
+<div class='price-val'>$287.24</div>
+<div class='chg' style='background:#FFF1F2;color:#DC2626'>-1.0% today</div>
+</div>
+<div class='yr-range-label'>Where it sits in its yearly range</div>
+<div class='range-lbl'><span>Yearly Low $259.00</span><span>18.9% of the way up</span><span>Yearly High $408.61</span></div>
+<div class='range-track'><div class='range-pin' style='left:calc(18.9% - 5px)'></div></div>
+</div>
+<div class='score-section'>
+<div class='score-badge' style='background:#FFFBEB;color:#D97706'>DECENT PICK</div>
+<div class='score-num'>Overall Score: <strong>74.8 / 100</strong></div>
+<div class='score-bars'>
+<div class='sbar'><span class='sbar-l'>Price Momentum</span><div class='sbar-t'><div class='sbar-f' style='width:47%;background:#D97706'></div></div><span class='sbar-v'>47%</span></div>
+<div class='sbar'><span class='sbar-l'>Risk Level</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
+<div class='sbar'><span class='sbar-l'>Company Quality</span><div class='sbar-t'><div class='sbar-f' style='width:95%;background:#059669'></div></div><span class='sbar-v'>95%</span></div>
+<div class='sbar'><span class='sbar-l'>Market Conditions</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
+<div class='sbar'><span class='sbar-l'>News & Events</span><div class='sbar-t'><div class='sbar-f' style='width:70%;background:#D97706'></div></div><span class='sbar-v'>70%</span></div>
+</div></div>
+<div class='checks'><div class='cl-t'>Safety Checks</div>
+<div class='cli'><div class='cli-q'>Is the price too high right now?</div><div class='cli-a'>✅ No — price is at a reasonable level</div></div>
+<div class='cli'><div class='cli-q'>Is the price trending upward?</div><div class='cli-a'>⚠️ Mixed — short-term up but not fully confirmed</div></div>
+<div class='cli'><div class='cli-q'>How is it doing vs. the past year?</div><div class='cli-a'>⚠️ Near its highest price in a year — elevated risk</div></div>
+</div>
+<div class='levels'>
+<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$286.38 – $288.10</div><div class='lbox-sub'>Best price to buy</div></div>
+<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$264.26</div><div class='lbox-sub'>Protect yourself here</div></div>
+<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$330.33</div><div class='lbox-sub'>Where it could go</div></div>
+</div>
+<div class='alloc-section' onclick='event.stopPropagation()'>
+<div class='alloc-title'>💵 How much do you want to invest?</div>
+<div class='alloc-row'>
+<input class='alloc-inp' id='alloc-inp-GOOGL' type='number' min='0' placeholder='$0'
+  oninput='updateRR("GOOGL",287.24,264.26,330.33)' />
+<span class='alloc-shares' id='shares-GOOGL'></span>
+</div>
+<div class='rr-panel'>
+<div class='rr-title'>Your Risk &amp; Reward</div>
+<div class='rr-row'><span>💰 You could make (if it hits target)</span><span class='rr-gain' id='rr-gain-GOOGL'>enter amount</span></div>
+<div class='rr-row'><span>🛑 You could lose (if it hits sell point)</span><span class='rr-loss' id='rr-loss-GOOGL'>enter amount</span></div>
+<div class='rr-row'><span>📊 For every $1 you risk, you could make</span><span class='rr-ratio' id='rr-ratio-GOOGL'>-</span></div>
+<div class='rr-explain' id='rr-explain-GOOGL'></div>
+</div>
+<button class='ask-axiom-btn' onclick='askAxiomAbout("GOOGL","HOLD",74.8,287.24,264.26,330.33)'>💬 Ask AXIOM — should I put money in GOOGL?</button>
 </div>
 <div class='sc-ai'>
 <div class='ai-badge'>🤖 AXIOM Coach says</div>
@@ -461,19 +591,19 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 </div>
 <div class='sc-right'>
 <div class='verdict' style='background:#FFFBEB;color:#D97706;border-color:#D97706'>HOLD</div>
-<div style='font-size:20px;font-weight:800;margin:4px 0'>$256.12</div>
+<div style='font-size:20px;font-weight:800;margin:4px 0'>$253.30</div>
 <div class='sc-summary'>Watch — not buying yet</div>
 </div></div>
 <div class='sc-expand' id='expand-card-CRWD'>▼ Tap to see full analysis</div>
 <div class='sc-body' id='body-card-CRWD'>
 <div class='sc-price'>
 <div style='display:flex;align-items:center;gap:10px;margin-bottom:10px'>
-<div class='price-val'>$256.12</div>
-<div class='chg' style='background:#F0FDF4;color:#059669'>+0.4% today</div>
+<div class='price-val'>$253.30</div>
+<div class='chg' style='background:#FFF1F2;color:#DC2626'>-1.1% today</div>
 </div>
 <div class='yr-range-label'>Where it sits in its yearly range</div>
-<div class='range-lbl'><span>Yearly Low $85.68</span><span>84.7% of the way up</span><span>Yearly High $286.99</span></div>
-<div class='range-track'><div class='range-pin' style='left:calc(84.7% - 5px)'></div></div>
+<div class='range-lbl'><span>Yearly Low $85.68</span><span>83.3% of the way up</span><span>Yearly High $286.99</span></div>
+<div class='range-track'><div class='range-pin' style='left:calc(83.3% - 5px)'></div></div>
 </div>
 <div class='score-section'>
 <div class='score-badge' style='background:#FFFBEB;color:#D97706'>DECENT PICK</div>
@@ -491,15 +621,15 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='cli'><div class='cli-q'>How is it doing vs. the past year?</div><div class='cli-a'>✅ Healthy — not at extreme highs or lows</div></div>
 </div>
 <div class='levels'>
-<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$255.35 – $256.89</div><div class='lbox-sub'>Best price to buy</div></div>
-<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$235.63</div><div class='lbox-sub'>Protect yourself here</div></div>
-<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$294.54</div><div class='lbox-sub'>Where it could go</div></div>
+<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$252.54 – $254.06</div><div class='lbox-sub'>Best price to buy</div></div>
+<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$233.04</div><div class='lbox-sub'>Protect yourself here</div></div>
+<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$291.30</div><div class='lbox-sub'>Where it could go</div></div>
 </div>
 <div class='alloc-section' onclick='event.stopPropagation()'>
 <div class='alloc-title'>💵 How much do you want to invest?</div>
 <div class='alloc-row'>
 <input class='alloc-inp' id='alloc-inp-CRWD' type='number' min='0' placeholder='$0'
-  oninput='updateRR("CRWD",256.12,235.63,294.54)' />
+  oninput='updateRR("CRWD",253.3,233.04,291.3)' />
 <span class='alloc-shares' id='shares-CRWD'></span>
 </div>
 <div class='rr-panel'>
@@ -509,7 +639,7 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='rr-row'><span>📊 For every $1 you risk, you could make</span><span class='rr-ratio' id='rr-ratio-CRWD'>-</span></div>
 <div class='rr-explain' id='rr-explain-CRWD'></div>
 </div>
-<button class='ask-axiom-btn' onclick='askAxiomAbout("CRWD","HOLD",74.1,256.12,235.63,294.54)'>💬 Ask AXIOM — should I put money in CRWD?</button>
+<button class='ask-axiom-btn' onclick='askAxiomAbout("CRWD","HOLD",74.1,253.3,233.04,291.3)'>💬 Ask AXIOM — should I put money in CRWD?</button>
 </div>
 <div class='sc-ai'>
 <div class='ai-badge'>🤖 AXIOM Coach says</div>
@@ -526,25 +656,25 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 </div>
 <div class='sc-right'>
 <div class='verdict' style='background:#FFFBEB;color:#D97706;border-color:#D97706'>HOLD</div>
-<div style='font-size:20px;font-weight:800;margin:4px 0'>$296.92</div>
+<div style='font-size:20px;font-weight:800;margin:4px 0'>$291.73</div>
 <div class='sc-summary'>Watch — not buying yet</div>
 </div></div>
 <div class='sc-expand' id='expand-card-SNOW'>▼ Tap to see full analysis</div>
 <div class='sc-body' id='body-card-SNOW'>
 <div class='sc-price'>
 <div style='display:flex;align-items:center;gap:10px;margin-bottom:10px'>
-<div class='price-val'>$296.92</div>
-<div class='chg' style='background:#F0FDF4;color:#059669'>+0.7% today</div>
+<div class='price-val'>$291.73</div>
+<div class='chg' style='background:#FFF1F2;color:#DC2626'>-1.8% today</div>
 </div>
 <div class='yr-range-label'>Where it sits in its yearly range</div>
-<div class='range-lbl'><span>Yearly Low $118.30</span><span>67.1% of the way up</span><span>Yearly High $384.56</span></div>
-<div class='range-track'><div class='range-pin' style='left:calc(67.1% - 5px)'></div></div>
+<div class='range-lbl'><span>Yearly Low $118.30</span><span>65.1% of the way up</span><span>Yearly High $384.56</span></div>
+<div class='range-track'><div class='range-pin' style='left:calc(65.1% - 5px)'></div></div>
 </div>
 <div class='score-section'>
 <div class='score-badge' style='background:#FFFBEB;color:#D97706'>DECENT PICK</div>
-<div class='score-num'>Overall Score: <strong>73.6 / 100</strong></div>
+<div class='score-num'>Overall Score: <strong>71.8 / 100</strong></div>
 <div class='score-bars'>
-<div class='sbar'><span class='sbar-l'>Price Momentum</span><div class='sbar-t'><div class='sbar-f' style='width:66%;background:#D97706'></div></div><span class='sbar-v'>66%</span></div>
+<div class='sbar'><span class='sbar-l'>Price Momentum</span><div class='sbar-t'><div class='sbar-f' style='width:62%;background:#D97706'></div></div><span class='sbar-v'>62%</span></div>
 <div class='sbar'><span class='sbar-l'>Risk Level</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
 <div class='sbar'><span class='sbar-l'>Company Quality</span><div class='sbar-t'><div class='sbar-f' style='width:50%;background:#D97706'></div></div><span class='sbar-v'>50%</span></div>
 <div class='sbar'><span class='sbar-l'>Market Conditions</span><div class='sbar-t'><div class='sbar-f' style='width:100%;background:#059669'></div></div><span class='sbar-v'>100%</span></div>
@@ -552,19 +682,19 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 </div></div>
 <div class='checks'><div class='cl-t'>Safety Checks</div>
 <div class='cli'><div class='cli-q'>Is the price too high right now?</div><div class='cli-a'>✅ No — price is at a reasonable level</div></div>
-<div class='cli'><div class='cli-q'>Is the price trending upward?</div><div class='cli-a'>✅ Yes — price is moving up steadily</div></div>
+<div class='cli'><div class='cli-q'>Is the price trending upward?</div><div class='cli-a'>⚠️ Mixed — short-term up but not fully confirmed</div></div>
 <div class='cli'><div class='cli-q'>How is it doing vs. the past year?</div><div class='cli-a'>✅ Healthy — not at extreme highs or lows</div></div>
 </div>
 <div class='levels'>
-<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$296.03 – $297.81</div><div class='lbox-sub'>Best price to buy</div></div>
-<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$273.17</div><div class='lbox-sub'>Protect yourself here</div></div>
-<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$341.46</div><div class='lbox-sub'>Where it could go</div></div>
+<div class='lbox'><div class='lbox-l'>Good Entry Price</div><div class='lbox-v' style='color:#059669'>$288.41 – $291.31</div><div class='lbox-sub'>Best price to buy</div></div>
+<div class='lbox'><div class='lbox-l'>Sell If It Drops To</div><div class='lbox-v' style='color:#DC2626'>$268.39</div><div class='lbox-sub'>Protect yourself here</div></div>
+<div class='lbox'><div class='lbox-l'>Price Target</div><div class='lbox-v' style='color:#1D4ED8'>$335.49</div><div class='lbox-sub'>Where it could go</div></div>
 </div>
 <div class='alloc-section' onclick='event.stopPropagation()'>
 <div class='alloc-title'>💵 How much do you want to invest?</div>
 <div class='alloc-row'>
 <input class='alloc-inp' id='alloc-inp-SNOW' type='number' min='0' placeholder='$0'
-  oninput='updateRR("SNOW",296.92,273.17,341.46)' />
+  oninput='updateRR("SNOW",291.73,268.39,335.49)' />
 <span class='alloc-shares' id='shares-SNOW'></span>
 </div>
 <div class='rr-panel'>
@@ -574,7 +704,7 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='rr-row'><span>📊 For every $1 you risk, you could make</span><span class='rr-ratio' id='rr-ratio-SNOW'>-</span></div>
 <div class='rr-explain' id='rr-explain-SNOW'></div>
 </div>
-<button class='ask-axiom-btn' onclick='askAxiomAbout("SNOW","HOLD",73.6,296.92,273.17,341.46)'>💬 Ask AXIOM — should I put money in SNOW?</button>
+<button class='ask-axiom-btn' onclick='askAxiomAbout("SNOW","HOLD",71.8,291.73,268.39,335.49)'>💬 Ask AXIOM — should I put money in SNOW?</button>
 </div>
 <div class='sc-ai'>
 <div class='ai-badge'>🤖 AXIOM Coach says</div>
@@ -582,7 +712,7 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='ai-watch'>⚠️ Watch for any big price drops — if it falls to the sell point, act quickly to protect yourself.</div>
 </div>
 </div></div></div>
-<div class='footer'>INVESTOR 101 · AXIOM US · Auto-updated Monday, December 21 2026 at 04:33 PM ET<br>For learning purposes only — not financial advice — all investing involves risk<br>Data: Finnhub / yfinance &nbsp;|&nbsp; AI Coach: Groq &nbsp;|&nbsp; Decisions: Rules-based model</div>
+<div class='footer'>INVESTOR 101 · AXIOM US · Auto-updated Tuesday, December 22 2026 at 12:18 PM ET<br>For learning purposes only — not financial advice — all investing involves risk<br>Data: Finnhub / yfinance &nbsp;|&nbsp; AI Coach: Groq &nbsp;|&nbsp; Decisions: Rules-based model</div>
 </div>
 <button class='chat-btn' onclick='toggleChat()'>💬 Ask AXIOM</button>
 <div class='chat-box' id='chatBox'>
@@ -596,7 +726,7 @@ body{background:var(--page);color:var(--ink);font-family:-apple-system,BlinkMacS
 <div class='chat-inp'><input id='chatIn' type='text' placeholder='Ask anything...' onkeydown='if(event.key=="Enter")sendMsg()'/><button onclick='sendMsg()'>Send</button></div>
 </div>
 <script>
-const PORTFOLIO = [{"sym":"AMZN","verdict":"BUY","score":87.6,"price":269.62,"stop":248.05,"target":310.06},{"sym":"GOOGL","verdict":"HOLD","score":78.6,"price":290.16,"stop":266.95,"target":333.68},{"sym":"TSLA","verdict":"HOLD","score":77.3,"price":391.54,"stop":360.22,"target":450.27},{"sym":"NVDA","verdict":"HOLD","score":69.8,"price":141.44,"stop":130.12,"target":162.66},{"sym":"CRWD","verdict":"HOLD","score":74.1,"price":256.12,"stop":235.63,"target":294.54},{"sym":"SNOW","verdict":"HOLD","score":73.6,"price":296.92,"stop":273.17,"target":341.46}];
+const PORTFOLIO = [{"sym":"COP","verdict":"BUY","score":80.8,"price":135.71,"stop":124.85,"target":156.07},{"sym":"MSFT","verdict":"BUY","score":80.8,"price":455.84,"stop":419.37,"target":524.22},{"sym":"AMZN","verdict":"BUY","score":87.6,"price":270.75,"stop":249.09,"target":311.36},{"sym":"TSLA","verdict":"HOLD","score":77.3,"price":389.03,"stop":357.91,"target":447.38},{"sym":"NVDA","verdict":"HOLD","score":69.8,"price":134.82,"stop":124.03,"target":155.04},{"sym":"GOOGL","verdict":"HOLD","score":74.8,"price":287.24,"stop":264.26,"target":330.33},{"sym":"CRWD","verdict":"HOLD","score":74.1,"price":253.3,"stop":233.04,"target":291.3},{"sym":"SNOW","verdict":"HOLD","score":71.8,"price":291.73,"stop":268.39,"target":335.49}];
 const BUDGET_DEFAULT = 500;
 const FEAR = 'GREED';
 
